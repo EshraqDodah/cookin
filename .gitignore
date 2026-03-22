@@ -1,0 +1,11 @@
+# Flutter  
+.dart_tool/  
+.build/  
+.pub/  
+build/  
+ios/Pods/  
+ios/.symlinks/  
+android/app/google-services.json  
+ios/Runner/GoogleService-Info.plist  
+.DS_Store  
+*.iml 
